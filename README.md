@@ -7,7 +7,7 @@
 ![Installable web app](https://img.shields.io/badge/PWA-installable-lightgrey)
 [![GitHub stars](https://img.shields.io/github/stars/kreaton/CheckYourLanguage?style=flat&logo=github&color=yellow)](https://github.com/kreaton/CheckYourLanguage/stargazers)
 
-⭐ If Check Your Language earns a place on your machine, [star it on GitHub](https://github.com/kreaton/CheckYourLanguage) — it's free, made by one developer, and stars are how other people find it.
+⭐ If Check Your Language earns a place on your machine, [star it on GitHub](https://github.com/kreaton/CheckYourLanguage) — it's free, made by one developer, and stars are how other people find it. I'd also be grateful if you [buy me a coffee ☕](https://www.buymeacoffee.com/phejndorf) to show your appreciation.
 
 ![Check Your Language: hear an everyday phrase in one language, then hear it in another, in eight languages](images/banner.png)
 
